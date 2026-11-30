@@ -1,0 +1,20 @@
+# Secrets -- never commit these
+.env
+.env.*
+!.env.example
+
+# Local data (contains member IDs and activity)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
